@@ -1,0 +1,8 @@
+{
+  "name": "Android-Agent-Hive--Runixlabs",
+  "description": "Autonomous ARM64 Android agent hive with DAG idempotent SQLite WAL queueing, MCP JSON-RPC 2.0 / SSE / mDNS hub, native AF_UNIX IPC, Keystore AES-256-GCM backups, Gemini SSE governance, thermal affinity control, and Samsung DeX multi-pane telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

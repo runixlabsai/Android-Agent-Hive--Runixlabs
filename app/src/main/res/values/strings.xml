@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Android-Agent-Hive--Runixlabs</string>
+    <string name="qs_tile_label">Runixlabs Hive</string>
+    <string name="notification_channel_thermal_name">Thermal &amp; Watchdog Alerts</string>
+    <string name="notification_channel_thermal_desc">Opt-in alerts when thermal throttling engages or autonomous watchdog recovers stalled tasks.</string>
+    <string name="shortcut_watchdog_short">WAL Sweep</string>
+    <string name="shortcut_watchdog_long">Run Watchdog WAL Sweep</string>
+    <string name="shortcut_repl_short">Gemini REPL</string>
+    <string name="shortcut_repl_long">Open Ctrl+K Gemini REPL</string>
+    <string name="shortcut_snapshot_short">Snapshot</string>
+    <string name="shortcut_snapshot_long">Open Encrypted Snapshot</string>
+    <string name="widget_description">Live Snapdragon thermals, free RAM, daemon count, and one-tap WAL sweep.</string>
+    <string name="widget_action_sweep">WAL Sweep</string>
+    <string name="ipc_console_title">IPC &amp; SQLITE WAL TELEMETRY</string>
+    <string name="ipc_console_subtitle">Live AF_UNIX probes, real SQLite PRAGMAs, and rotating 500-row log buffer</string>
+    <string name="ipc_export_logs_action">Export Logs</string>
+    <string name="ipc_clear_logs_action">Clear Logs</string>
+    <string name="mcp_strict_live_mode">Strict Live Mode</string>
+    <string name="mcp_discover_lan">Discover LAN</string>
+    <string name="mcp_cert_pin_hint">Optional SHA-256 Pin (https:// non-loopback)</string>
+    <string name="action_share_markdown">Share Markdown</string>
+</resources>

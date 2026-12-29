@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="backups/" />
+        <exclude domain="file" path="last_crash.json" />
+        <exclude domain="database" path="android_agent_hive_runixlabs.db" />
+        <exclude domain="database" path="android_agent_hive_runixlabs.db-wal" />
+        <exclude domain="database" path="android_agent_hive_runixlabs.db-shm" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="backups/" />
+        <exclude domain="file" path="last_crash.json" />
+        <exclude domain="database" path="android_agent_hive_runixlabs.db" />
+        <exclude domain="database" path="android_agent_hive_runixlabs.db-wal" />
+        <exclude domain="database" path="android_agent_hive_runixlabs.db-shm" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="watchdog_sweep"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutShortLabel="@string/shortcut_watchdog_short"
+        android:shortcutLongLabel="@string/shortcut_watchdog_long">
+        <intent
+            android:action="com.aistudio.omniagent.ACTION_SHORTCUT_WATCHDOG"
+            android:targetPackage="com.aistudio.omniagent.dngrps"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="hive_shortcut_action" android:value="watchdog_sweep" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="gemini_repl"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutShortLabel="@string/shortcut_repl_short"
+        android:shortcutLongLabel="@string/shortcut_repl_long">
+        <intent
+            android:action="com.aistudio.omniagent.ACTION_SHORTCUT_REPL"
+            android:targetPackage="com.aistudio.omniagent.dngrps"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="hive_shortcut_action" android:value="gemini_repl" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="encrypted_snapshot"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutShortLabel="@string/shortcut_snapshot_short"
+        android:shortcutLongLabel="@string/shortcut_snapshot_long">
+        <intent
+            android:action="com.aistudio.omniagent.ACTION_SHORTCUT_SNAPSHOT"
+            android:targetPackage="com.aistudio.omniagent.dngrps"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="hive_shortcut_action" android:value="encrypted_snapshot" />
+        </intent>
+    </shortcut>
+</shortcuts>

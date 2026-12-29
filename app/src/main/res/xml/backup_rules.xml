@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude Keystore-bound encrypted bundles and live SQLite WAL files:
+         Android Keystore keys do not transfer across devices, so restoring them
+         produces unreadable archives or torn WAL pages. -->
+    <exclude domain="file" path="backups/" />
+    <exclude domain="file" path="last_crash.json" />
+    <exclude domain="database" path="android_agent_hive_runixlabs.db" />
+    <exclude domain="database" path="android_agent_hive_runixlabs.db-wal" />
+    <exclude domain="database" path="android_agent_hive_runixlabs.db-shm" />
+</full-backup-content>
